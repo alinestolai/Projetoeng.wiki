@@ -1,4 +1,4 @@
-# Politica de privacidade
+# Politíca de privacidade 👮‍♂️
 
 #### Para ser algo totalmente seguro, é preciso regras. As regras do Choose Your Date são:
 
