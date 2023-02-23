@@ -4,7 +4,7 @@ O choose your date permite com apenas um clique você escolher um parceiro para 
 
 **As atividades precisam ser em público para segurança dos parceiros**
 
-## Exemplos de atividades:
+#### Exemplos de atividades:
 
-..*teste
+⋅⋅* Unordered sub-list
 
