@@ -12,5 +12,5 @@ O choose your date permite com apenas um clique você escolher um parceiro para 
 - Assistir um jogo de futebol;
 - Ir ao mercado.
 
-Há inúmeras de atividades publicas que podemos fazer, o objetivo real do choose your date é ter a opção de poder escolher algum acompanhante para fazer essas atividades, podem ser atividades com fins românticos ou não, apenas se vc quer alguma companhia para fazer algo
+Há inúmeras atividades publicas que podemos fazer, o objetivo real do choose your date é ter a opção de poder escolher alguém para fazer essas atividades com você, que podem ser com fins românticos ou apenas uma companhia para fazer algo.
 
