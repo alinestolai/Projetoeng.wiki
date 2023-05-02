@@ -11,3 +11,16 @@ Feito por Aline Stolai
 <div align="center">
 <img src="https://raw.githubusercontent.com/alinestolai/Projetoeng/main/mapa 2.png" alt="Logo"/>
 </div>
+
+Feito por Gabriel Lopez Vendramini
+# Cancelamento Cliente
+<div align="center">
+<img src="https://raw.githubusercontent.com/alinestolai/Projetoeng/main/mapa 2.png" alt="Logo"/>
+</div>
+Feito por Aline Stolai
+
+# Cancelamento Parceiro
+<div align="center">
+<img src="https://raw.githubusercontent.com/alinestolai/Projetoeng/main/mapa 2.png" alt="Logo"/>
+</div>
+Feito por Gabriel Lopez Vendramini
