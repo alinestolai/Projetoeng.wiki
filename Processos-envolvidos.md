@@ -24,3 +24,9 @@ Feito por Aline Stolai
 <img src="https://raw.githubusercontent.com/alinestolai/Projetoeng/main/mapa 2.png" alt="Logo"/>
 </div>
 Feito por Gabriel Lopez Vendramini
+
+# Avaliação
+<div align="center">
+<img src="https://raw.githubusercontent.com/alinestolai/Projetoeng/main/mapa 2.png" alt="Logo"/>
+</div>
+Feito por Gabriel Lopez Vendramini
