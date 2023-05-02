@@ -1,8 +1,6 @@
 # Descrição👩🏻‍❤️‍👨🏽
 
-O Choose Your Date permite com apenas um clique você escolher um parceiro para te acompanhar em alguma atividade. A atividade pode ser romântica ou não.
-
-**As atividades precisam ser em público para segurança dos parceiros**
+O Choose Your Date é uma plataforma que permite a você encontrar um parceiro para acompanhá-lo em atividades públicas.O objetivo da plataforma é fornecer uma opção conveniente e segura para aqueles que desejam desfrutar dessas atividades na companhia de outras pessoas. As atividades são realizadas em público para garantir a segurança dos parceiros. O Choose Your Date oferece a possibilidade de encontrar alguém para uma atividade romântica ou simplesmente para ter uma companhia agradável. A plataforma oferece inúmeras opções de atividades públicas para escolher e desfrutar com um parceiro.
 
 #### Exemplos de atividades:
 
@@ -12,5 +10,6 @@ O Choose Your Date permite com apenas um clique você escolher um parceiro para 
 - Assistir um jogo de futebol;
 - Ir ao mercado.
 
-Há inúmeras atividades publicas que podemos fazer, o objetivo real do Choose Your Date é ter a opção de poder escolher alguém para fazer essas atividades com você, que podem ser com fins românticos ou simplesmente uma companhia para fazer algo.
+
+
 
