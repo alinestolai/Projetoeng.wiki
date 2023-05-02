@@ -1,3 +1,3 @@
 # Como usar o Choose Your Date? 🤔
 
-Assim como qualquer outra rede social para estabelecer relacionamentos, haverá opções de pessoas para vc escolher. Assim que a pessoa for escolhida, será necessário pagar um valor a cada hora que você estará com ela. O valor varia de acordo com a demanda da pessoa.
+Assim como em qualquer outra rede social para relacionamentos, no Choose Your Date haverá opções de pessoas para você escolher. Depois de escolher uma pessoa, será necessário pagar um valor por hora que você passar com ela. O valor varia de acordo com a demanda da pessoa escolhida.
