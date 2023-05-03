@@ -6,7 +6,7 @@
 
 Feito por Aline Stolai
 
-# Tornando se parceiro
+# Tornando-se parceiro
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/alinestolai/Projetoeng/main/mapa 2.png" alt="Logo"/>
