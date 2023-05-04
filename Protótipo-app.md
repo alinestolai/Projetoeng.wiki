@@ -5,3 +5,5 @@
 # Tornando-se parceiro
 
 ![Foto 2](https://github.com/alinestolai/Projetoeng/blob/main/imagens/foto2.png)
+
+# Cancelamento do parceiro
