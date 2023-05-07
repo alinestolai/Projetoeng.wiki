@@ -14,10 +14,8 @@ Parceiros : Usuários intermediários que farão uso do sistema para acompanhar 
 # Casos de uso
 Casos de uso
 ----------
-1. CSU001 - Realiza cadastro: Funcionalidade em que o cliente e a lavanderia irão solicitar a adesão ao sistema.
-2. CSU002 - Solicita Agendamento: Funcionalidade em que o cliente irá agendar o serviço desejado de acordo com as datas disponíveis informadas pela lavanderia escolhida.
-3. CSU003 - Realiza Serviço: Funcionalidade em que a lavanderia executará o serviço escolhido pelo cliente.
-4. CSU004 - Realiza Pagamento: Funcionalidade na qual o cliente irá fazer o pagamento do serviço escolhido.
-5. CSU005 - Gerencia o Pagamento: Funcionalidade que faz com que o meio de pagamento seja responsabilidade da A&SClean.
-6. CSU006 - Avalia Prestador: Funcionalidade onde o cliente irá avaliar o serviço prestado pela Lavanderia.
+1. CSU001 - Solicita Agendamento: Funcionalidade em que o cliente irá agendar o date desejado de acordo com as datas disponíveis.
+2. CSU003 - Fazer: Funcionalidade na qual o cliente irá fazer o pagamento, assim reservando a data na agenda do parceiro.
+3. CSU004 - Consulta agenda: Funcionalidade na qual o cliente e parceiro podem ver os dates.
+4.. CSU006 - Avaliação: Funcionalidade onde o cliente irá avaliar o serviço prestado pelo parceiro.
 
