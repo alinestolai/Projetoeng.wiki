@@ -5,6 +5,7 @@
 </div>
 
 # Atores do sistema
-Exemplo   
+Atores
 ----------
 Cliente: Usuários finais que usarão o sistema para agendamento de dates.
+Parceiros : Usuários intermediários que farão uso do sistema para acompanhar as pessoas.
