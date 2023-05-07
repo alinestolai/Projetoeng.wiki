@@ -15,7 +15,7 @@ Feito por Aline Stolai
 Feito por Gabriel Lopez Vendramini
 # Modificação de agendamento Cliente
 <div align="center">
-<img src="https://raw.githubusercontent.com/alinestolai/Projetoeng/main/mapa 2.png" alt="Logo"/>
+<img src= "https://github.com/alinestolai/Projetoeng/blob/main/imagens/cancelamento_cliente.drawio.png" alt = logo >
 </div>
 Feito por Aline Stolai
 
