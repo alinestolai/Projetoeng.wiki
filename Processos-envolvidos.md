@@ -13,7 +13,7 @@ Feito por Aline Stolai
 </div>
 
 Feito por Gabriel Lopez Vendramini
-# Cancelamento Cliente
+# Modificação de agendamento Cliente
 <div align="center">
 <img src="https://raw.githubusercontent.com/alinestolai/Projetoeng/main/mapa 2.png" alt="Logo"/>
 </div>
