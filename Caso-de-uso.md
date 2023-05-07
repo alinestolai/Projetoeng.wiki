@@ -19,3 +19,6 @@ Casos de uso
 3. CSU003 - Consulta agenda: Funcionalidade na qual o cliente e parceiro podem ver os dates.
 4. CSU004 - Avaliação: Funcionalidade onde o cliente irá avaliar o serviço prestado pelo parceiro.
 
+# Lista de Processos que cada ator participa
+
+
