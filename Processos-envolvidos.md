@@ -19,10 +19,11 @@ Feito por Gabriel Lopez Vendramini
 <img src= "https://github.com/alinestolai/Projetoeng/blob/main/imagens/cancelamento_cliente.drawio.png" alt = logo >
 </div>
 
-Feito por Aline Stolai
+Feito por Gabriel Lopez Vendramini
+
 
 # Avaliação
 <div align="center">
 <img src="https://github.com/alinestolai/Projetoeng/blob/main/imagens/choose%20your%20date.drawio.png" alt="Logo"/>
 </div>
-Feito por Gabriel Lopez Vendramini
+Feito por Aline Stolai
