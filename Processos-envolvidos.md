@@ -21,9 +21,9 @@ Feito por Gabriel Lopez Vendramini
 
 Feito por Gabriel Lopez Vendramini
 
-
 # Avaliação
 <div align="center">
 <img src="https://github.com/alinestolai/Projetoeng/blob/main/imagens/choose%20your%20date.drawio.png" alt="Logo"/>
 </div>
+
 Feito por Aline Stolai
