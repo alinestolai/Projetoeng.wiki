@@ -15,7 +15,7 @@ Parceiros : Usuários intermediários que farão uso do sistema para acompanhar 
 Casos de uso
 ----------
 1. CSU001 - Solicita Agendamento: Funcionalidade em que o cliente irá agendar o date desejado de acordo com as datas disponíveis.
-2. CSU003 - Fazer: Funcionalidade na qual o cliente irá fazer o pagamento, assim reservando a data na agenda do parceiro.
-3. CSU004 - Consulta agenda: Funcionalidade na qual o cliente e parceiro podem ver os dates.
-4.CSU006 - Avaliação: Funcionalidade onde o cliente irá avaliar o serviço prestado pelo parceiro.
+2. CSU002 - Fazer: Funcionalidade na qual o cliente irá fazer o pagamento, assim reservando a data na agenda do parceiro.
+3. CSU003 - Consulta agenda: Funcionalidade na qual o cliente e parceiro podem ver os dates.
+4. CSU004 - Avaliação: Funcionalidade onde o cliente irá avaliar o serviço prestado pelo parceiro.
 
