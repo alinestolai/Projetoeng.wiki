@@ -27,9 +27,9 @@ Descrição:           |Utiliza a plataforma para agendar um date. Aqui ele info
 
  Processo            | 002
 ---------------------| ----------------------------------------------------------------------------------------------------------
-Ator:                |Cliente/Parceiro
+Ator:                |Parceiro
 Caso  de uso :       |Consulta agenda.
-Descrição            |Neste Processo o Cliente e o Parceiro pode consultar suas agendas.
+Descrição            |Neste Processo o Parceiro pode consultar suas agendas.
 
  Processo            | 003
 ---------------------| ----------------------------------------------------------------------------------------------------------
