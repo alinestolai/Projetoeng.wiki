@@ -18,6 +18,8 @@ Exemplo   | Valor do exemplo
 5         |O usuário faz o pagamento 
 6         |A plataforma faz a reserva
 
+Feito Por Gabriel Lopez Vendramini
+
 # Consulta a agenda
 
 Exemplo          | Valor do exemplo
@@ -33,6 +35,8 @@ Exemplo   | Valor do exemplo
 ----------| ------
 1         |O Parceiro abre a agenda
 2         |O Parceiro verifica dentro da agenda os dias e horários do encontros.
+
+Feito Por Aline Stolai
 
 # Avaliação
 
@@ -53,3 +57,5 @@ Exemplo   | Valor do exemplo
 4         |A Choose your date informa a qualidade do serviço prestado(através de estrelas)
 5         |A Choose your date armazena as informações da avaliação.
 6         |A Choose your date repassa a avaliação recebida do cliente para o prestador que foi responsável pelo serviço.
+
+Feito Por Aline Stolai
