@@ -1,6 +1,6 @@
 ![](https://github.com/alinestolai/Projetoeng/blob/main/imagens/diagrama%20de%20classe.drawio%20(1).png)
 
-# Agendamento date
+# Choose Your Date
 
 Exemplo          | Valor do exemplo
 -----------------| ------
@@ -11,6 +11,7 @@ Pós-Condições    |A Choose your date armazena os detalhes do agendamento, e m
 Ponto de Inclusão|Não há nenhum Ponto de Inclusão
 Ponto de Extensão|Não há nenhum Ponto de Extensão
 
+# Cliente
 Exemplo   | Valor do exemplo
 ----------| ------
 1         |O usuário seleciona a opção de agendar um encontro e escolhe a atividade desejada e a data e horário disponíveis.
@@ -22,7 +23,7 @@ Exemplo   | Valor do exemplo
 
 Feito Por Gabriel Lopez Vendramini
 
-# Consulta a agenda
+# Parceiro
 
 Exemplo          | Valor do exemplo
 -----------------| ------
@@ -33,6 +34,8 @@ Pós-Condições    |O cliente e o parceiro devem ir ao date
 Ponto de Inclusão|Não há nenhum Ponto de Inclusão
 Ponto de Extensão|Não há nenhum Ponto de Extensão
 
+# Agenda
+
 Exemplo   | Valor do exemplo
 ----------| ------
 1         |O Parceiro abre a agenda
@@ -41,6 +44,50 @@ Exemplo   | Valor do exemplo
 Feito Por Aline Stolai
 
 # Avaliação
+
+Exemplo          | Valor do exemplo
+-----------------| ------
+Ator             |Cliente
+Descrição        |Realizar a avaliação do date.
+Pré-Condições    |O cliente deverá ter uma avaliação pendente de um date realizado
+Pós-Condições    |A choose your date armazena as avaliações dos clientes e repassa para os prestadores
+Ponto de Inclusão|Não há nenhum Ponto de Inclusão
+Ponto de Extensão|Não há nenhum Ponto de Extensão
+
+Exemplo   | Valor do exemplo
+----------| ------
+1         |Acaba o date.
+2         |A Choose your date notifica o cliente de que a avaliação do serviço está disponível.
+3         |A Choose your date exibe a página de avaliação ao cliente.
+4         |A Choose your date informa a qualidade do serviço prestado(através de estrelas)
+5         |A Choose your date armazena as informações da avaliação.
+6         |A Choose your date repassa a avaliação recebida do cliente para o prestador que foi responsável pelo serviço.
+
+Feito Por Aline Stolai
+
+# Pagamento
+
+Exemplo          | Valor do exemplo
+-----------------| ------
+Ator             |Cliente
+Descrição        |Realizar a avaliação do date.
+Pré-Condições    |O cliente deverá ter uma avaliação pendente de um date realizado
+Pós-Condições    |A choose your date armazena as avaliações dos clientes e repassa para os prestadores
+Ponto de Inclusão|Não há nenhum Ponto de Inclusão
+Ponto de Extensão|Não há nenhum Ponto de Extensão
+
+Exemplo   | Valor do exemplo
+----------| ------
+1         |Acaba o date.
+2         |A Choose your date notifica o cliente de que a avaliação do serviço está disponível.
+3         |A Choose your date exibe a página de avaliação ao cliente.
+4         |A Choose your date informa a qualidade do serviço prestado(através de estrelas)
+5         |A Choose your date armazena as informações da avaliação.
+6         |A Choose your date repassa a avaliação recebida do cliente para o prestador que foi responsável pelo serviço.
+
+Feito Por Aline Stolai
+
+# Encontros
 
 Exemplo          | Valor do exemplo
 -----------------| ------
