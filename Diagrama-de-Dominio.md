@@ -4,12 +4,10 @@
 
 Exemplo          | Valor do exemplo
 -----------------| ------
-Ator             |Cliente
-Descrição        |Utiliza a plataforma para agendar um date. Aqui ele informa o tipo de date e opta por uma das datas disponíveis na agenda do parceiro.
-Pré-Condições    |A Choose your date exibe a página inicial contendo atividade desejada e os respectivos horários disponíveis.
-Pós-Condições    |A Choose your date armazena os detalhes do agendamento, e marca na agenda da parceira.
-Ponto de Inclusão|Não há nenhum Ponto de Inclusão
-Ponto de Extensão|Não há nenhum Ponto de Extensão
+razao_social     |nome da empresa
+id_encontro      |Cada Número recebe 
+id_pagamento     |A Choose your date exibe a página inicial contendo atividade desejada e os respectivos horários disponíveis.
+
 
 # Cliente
 Exemplo   | Valor do exemplo
