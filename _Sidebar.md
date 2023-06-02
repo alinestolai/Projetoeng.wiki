@@ -5,3 +5,4 @@
 * [Protótipos](https://github.com/alinestolai/Projetoeng/wiki/Prot%C3%B3tipo-app)
 * [Caso de uso](https://github.com/alinestolai/Projetoeng/wiki/Caso-de-uso)
 * [Especificação do caso de uso](https://github.com/alinestolai/Projetoeng/wiki/Especifica%C3%A7%C3%A3o-de-caso-do-uso)
+* [Modelo] (https://github.com/alinestolai/Projetoeng/wiki/Modelo)
