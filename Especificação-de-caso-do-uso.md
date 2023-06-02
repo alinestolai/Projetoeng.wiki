@@ -1,6 +1,6 @@
 # Agendamento date
 
-Exemplo          | Valor do exemplo
+001              | Agendamento do Date
 -----------------| ------
 Ator             |Cliente
 Descrição        |Utiliza a plataforma para agendar um date. Aqui ele informa o tipo de date e opta por uma das datas disponíveis na agenda do parceiro.
@@ -9,7 +9,7 @@ Pós-Condições    |A Choose your date armazena os detalhes do agendamento, e m
 Ponto de Inclusão|Não há nenhum Ponto de Inclusão
 Ponto de Extensão|Não há nenhum Ponto de Extensão
 
-Exemplo   | Valor do exemplo
+001       | Fluxo Principal
 ----------| ------
 1         |O usuário seleciona a opção de agendar um encontro e escolhe a atividade desejada e a data e horário disponíveis.
 2         |A plataforma apresenta uma lista de pessoas compatíveis com base nos interesses e preferências do usuário.
@@ -22,7 +22,7 @@ Feito Por Gabriel Lopez Vendramini
 
 # Consulta a agenda
 
-Exemplo          | Valor do exemplo
+002              |  Consulta a agenda
 -----------------| ------
 Ator             |Parceiro
 Descrição        |O parceiro verifica as informações do date como por exemplo a data
@@ -31,7 +31,7 @@ Pós-Condições    |O cliente e o parceiro devem ir ao date
 Ponto de Inclusão|Não há nenhum Ponto de Inclusão
 Ponto de Extensão|Não há nenhum Ponto de Extensão
 
-Exemplo   | Valor do exemplo
+002       | Fluxo Principal
 ----------| ------
 1         |O Parceiro abre a agenda
 2         |O Parceiro verifica dentro da agenda os dias e horários do encontros.
@@ -40,7 +40,7 @@ Feito Por Aline Stolai
 
 # Avaliação
 
-Exemplo          | Valor do exemplo
+003              | Avaliação
 -----------------| ------
 Ator             |Cliente
 Descrição        |Realizar a avaliação do date.
@@ -49,7 +49,7 @@ Pós-Condições    |A choose your date armazena as avaliações dos clientes e 
 Ponto de Inclusão|Não há nenhum Ponto de Inclusão
 Ponto de Extensão|Não há nenhum Ponto de Extensão
 
-Exemplo   | Valor do exemplo
+003       | Fluxo Principal
 ----------| ------
 1         |Acaba o date.
 2         |A Choose your date notifica o cliente de que a avaliação do serviço está disponível.
