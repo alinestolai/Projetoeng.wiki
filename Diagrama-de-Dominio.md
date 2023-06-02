@@ -4,105 +4,57 @@
 
 Exemplo          | Valor do exemplo
 -----------------| ------
-razao_social     |nome da empresa
-id_encontro      |Cada Número recebe 
-id_pagamento     |A Choose your date exibe a página inicial contendo atividade desejada e os respectivos horários disponíveis.
+razao_social     |Nome da empresa
+id_encontro      |Esse é um código que nos ajuda a identificar o encontro internamente
+id_pagamento     |Esse é um código que nos ajuda a identificar o pagamento internamente
 
 
 # Cliente
 Exemplo   | Valor do exemplo
 ----------| ------
-1         |O usuário seleciona a opção de agendar um encontro e escolhe a atividade desejada e a data e horário disponíveis.
-2         |A plataforma apresenta uma lista de pessoas compatíveis com base nos interesses e preferências do usuário.
-3         |O usuário escolhe a pessoa com quem deseja sair e envia uma solicitação de agendamento.
-4         |A plataforma faz uma pré-reserva e exibe a opção de pagamento.
-5         |O usuário faz o pagamento 
-6         |A plataforma faz a reserva
-
-Feito Por Gabriel Lopez Vendramini
+Nome      |Nome do cliente 
+Idade     | Idade
 
 # Parceiro
 
 Exemplo          | Valor do exemplo
 -----------------| ------
-Ator             |Parceiro
-Descrição        |O parceiro verifica as informações do date como por exemplo a data
-Pré-Condições    |O cliente deve ter realizado um agendamento e feito o pagamento.
-Pós-Condições    |O cliente e o parceiro devem ir ao date 
-Ponto de Inclusão|Não há nenhum Ponto de Inclusão
-Ponto de Extensão|Não há nenhum Ponto de Extensão
+Nome             | Nome do parceiro
+
 
 # Agenda
 
-Exemplo   | Valor do exemplo
-----------| ------
-1         |O Parceiro abre a agenda
-2         |O Parceiro verifica dentro da agenda os dias e horários do encontros.
+Exemplo    | Valor do exemplo
+---------- | ------
+Id_encontro|Esse é um código que nos ajuda a identificar o encontro internamente
+Data       |Dia, Mês, Ano e hora do encontro
+Local      |Endereço do encontro
+Atividade  |Atividade a ser exercida durante o encontro
 
-Feito Por Aline Stolai
 
 # Avaliação
 
 Exemplo          | Valor do exemplo
 -----------------| ------
-Ator             |Cliente
-Descrição        |Realizar a avaliação do date.
-Pré-Condições    |O cliente deverá ter uma avaliação pendente de um date realizado
-Pós-Condições    |A choose your date armazena as avaliações dos clientes e repassa para os prestadores
-Ponto de Inclusão|Não há nenhum Ponto de Inclusão
-Ponto de Extensão|Não há nenhum Ponto de Extensão
+Id_encontro      |Esse é um código que nos ajuda a identificar o encontro internamente
+Nota             |Nota em formato de estrela 
+Comentários      |Comentários que o cliente acha pertinente sobre o encontro 
 
-Exemplo   | Valor do exemplo
-----------| ------
-1         |Acaba o date.
-2         |A Choose your date notifica o cliente de que a avaliação do serviço está disponível.
-3         |A Choose your date exibe a página de avaliação ao cliente.
-4         |A Choose your date informa a qualidade do serviço prestado(através de estrelas)
-5         |A Choose your date armazena as informações da avaliação.
-6         |A Choose your date repassa a avaliação recebida do cliente para o prestador que foi responsável pelo serviço.
-
-Feito Por Aline Stolai
 
 # Pagamento
 
 Exemplo          | Valor do exemplo
 -----------------| ------
-Ator             |Cliente
-Descrição        |Realizar a avaliação do date.
-Pré-Condições    |O cliente deverá ter uma avaliação pendente de um date realizado
-Pós-Condições    |A choose your date armazena as avaliações dos clientes e repassa para os prestadores
-Ponto de Inclusão|Não há nenhum Ponto de Inclusão
-Ponto de Extensão|Não há nenhum Ponto de Extensão
+Id_pagamento     |Esse é um código que nos ajuda a identificar o pagamento internamente
+Valor            |Valor do pagamento
+Forma_pagamento  |Forma de pagamento
 
-Exemplo   | Valor do exemplo
-----------| ------
-1         |Acaba o date.
-2         |A Choose your date notifica o cliente de que a avaliação do serviço está disponível.
-3         |A Choose your date exibe a página de avaliação ao cliente.
-4         |A Choose your date informa a qualidade do serviço prestado(através de estrelas)
-5         |A Choose your date armazena as informações da avaliação.
-6         |A Choose your date repassa a avaliação recebida do cliente para o prestador que foi responsável pelo serviço.
-
-Feito Por Aline Stolai
 
 # Encontros
 
 Exemplo          | Valor do exemplo
 -----------------| ------
-Ator             |Cliente
-Descrição        |Realizar a avaliação do date.
-Pré-Condições    |O cliente deverá ter uma avaliação pendente de um date realizado
-Pós-Condições    |A choose your date armazena as avaliações dos clientes e repassa para os prestadores
-Ponto de Inclusão|Não há nenhum Ponto de Inclusão
-Ponto de Extensão|Não há nenhum Ponto de Extensão
-
-Exemplo   | Valor do exemplo
-----------| ------
-1         |Acaba o date.
-2         |A Choose your date notifica o cliente de que a avaliação do serviço está disponível.
-3         |A Choose your date exibe a página de avaliação ao cliente.
-4         |A Choose your date informa a qualidade do serviço prestado(através de estrelas)
-5         |A Choose your date armazena as informações da avaliação.
-6         |A Choose your date repassa a avaliação recebida do cliente para o prestador que foi responsável pelo serviço.
-
-Feito Por Aline Stolai
+Id_encontro      |Esse é um código que nos ajuda a identificar o encontro internamente
+Data             |Dia, Mês, Ano e hora do encontro
+Lugar            |Endereço do encontro
+Atividade        |Atividade a ser exercida durante o encontro 
